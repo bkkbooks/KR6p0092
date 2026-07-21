@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0092_000.yaml, hash: 'sha256:0dd4fc6c35c677b27ebbeed734ab7000d32cd30925beff47fdde14089a7deb52'}
+  - {seq: 0, filename: KR6p0092_000.yaml, hash: 'sha256:0ca8084a1120410a10c0167f85bfe2f2110c1f2c0fe84c0d7ecbed09dcb89742'}
   - {seq: 1, filename: KR6p0092_001.yaml, hash: 'sha256:d4daa23ad6f11d57e913f5fcdf1a03c93bd4c39b4fa7d8e8c0fb51b6a2baa700'}
   - {seq: 2, filename: KR6p0092_002.yaml, hash: 'sha256:314520874656a40d3eecba15e38bc339ba9502c718d4260405103dfa76842eeb'}
   - {seq: 3, filename: KR6p0092_003.yaml, hash: 'sha256:cff3b727cca03b5872e30e811949ffd12b68970bede2cb24f98c3831fc52f567'}
   - {seq: 4, filename: KR6p0092_004.yaml, hash: 'sha256:b57cc7b22b67f20fc9f66c9b82b608e95b37b0c4840a39a79d0ace46c38b5e7a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0092_000.markers.yaml, hash: 'sha256:bd111ebe812a2d5556d6ebd563fad0ba95489f0ec120d2534d77d6583ed8f69c'}
+  - {seq: 0, role: markers, filename: assets/KR6p0092_000.markers.yaml, hash: 'sha256:84a3605df8dfaf6160e7250fdf6d9d1bb732b796a49f4673d3542583d10df525'}
   - {seq: 1, role: markers, filename: assets/KR6p0092_001.markers.yaml, hash: 'sha256:8f11bbe921211cebbd343bfe14cd8d17a5609c6401fdcd0b59bbda125db24703'}
   - {seq: 2, role: markers, filename: assets/KR6p0092_002.markers.yaml, hash: 'sha256:e5dd969e0c3fea30cc698cea6984ea4ef89892fa1c4ebc2f543b610705046a0b'}
   - {seq: 3, role: markers, filename: assets/KR6p0092_003.markers.yaml, hash: 'sha256:36ad9a03e35732f4945dd921891d865493dc95ae8e668743a788e0c673607bf2'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1173-A 周安士居士傳
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-2
     span:
-    - front
+    - body
     - 526
     - 526
   label: No. 1173-B 像贊
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-3
     span:
-    - front
+    - body
     - 1923
     - 1923
   label: 西歸直指全集目次
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-4
     span:
-    - front
+    - body
     - 2467
     - 2467
   label: No. 1173-C 圖
@@ -77,7 +77,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-5
     span:
-    - front
+    - body
     - 2467
     - 2467
   label: 西方有十種勝
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-6
     span:
-    - front
+    - body
     - 2473
     - 2473
   label: 雲棲大師普勸念佛
@@ -97,7 +97,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-7
     span:
-    - front
+    - body
     - 2481
     - 2481
   label: 念佛九種勝
@@ -107,7 +107,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-8
     span:
-    - front
+    - body
     - 2486
     - 2486
   label: 三界四生六道
@@ -117,7 +117,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-9
     span:
-    - front
+    - body
     - 2492
     - 2492
   label: 七種不淨觀
@@ -127,7 +127,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-10
     span:
-    - front
+    - body
     - 2497
     - 2497
   label: 三種人必定往生
@@ -137,7 +137,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-11
     span:
-    - front
+    - body
     - 2504
     - 2504
   label: 發五種心決定往生
@@ -147,7 +147,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-12
     span:
-    - front
+    - body
     - 2512
     - 2512
   label: 九想觀
@@ -157,7 +157,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-13
     span:
-    - front
+    - body
     - 2515
     - 2515
   label: 白骨觀
@@ -167,7 +167,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-14
     span:
-    - front
+    - body
     - 2518
     - 2518
   label: 七可惜
@@ -2083,7 +2083,7 @@ table_of_contents:
   label: No. 1173-D
   type: mulu
   level: 1
-hash: sha256:50ca57095611e7656dc3c5bfd663c196f0b89bdca08fdb4fe8c5811e7a37bcda
+hash: sha256:71767c516622ce97c8ae79100e56ba46cdc4a541e586570da2321fd743d0d2f6
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

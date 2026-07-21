@@ -19,13 +19,13 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0092_000-X.yaml, hash: 'sha256:24a256eb6baebbbdea49e8de1c75dbdb7aa1e560ae079dc94244e7e2608d96a8'}
+  - {seq: 0, filename: KR6p0092_000-X.yaml, hash: 'sha256:02d929225e16531ee1ce19597c13cffb33d8b92d62b2833ab40cf98dd8237b13'}
   - {seq: 1, filename: KR6p0092_001-X.yaml, hash: 'sha256:383d7b6e74b2dcfcb95e7d7c36ba7ba2d3975d32d9ab7a5f1018011b50d50cd9'}
   - {seq: 2, filename: KR6p0092_002-X.yaml, hash: 'sha256:8deb656c9863a25918da526f328d761e7229ed02a3cb27a754260bc83106f2ba'}
   - {seq: 3, filename: KR6p0092_003-X.yaml, hash: 'sha256:940cac7d4023130066a3e86c3a38215274d4ad30b2e52e253ef4ab23756703dc'}
   - {seq: 4, filename: KR6p0092_004-X.yaml, hash: 'sha256:e1285e45da86f46a85b51933a91d2b1553a7e6282628ee5f688b4336f56a6e32'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0092_000-X.markers.yaml, hash: 'sha256:8cbcd1ae20964a39aa72bbbd5be89dda63e797b60cd90d05e3e8265649d59e8f'}
+  - {seq: 0, role: markers, filename: assets/KR6p0092_000-X.markers.yaml, hash: 'sha256:32343d2bcb236e5a25493c8d1179a905d498398ce7089062fe4e0e1642ce39b5'}
   - {seq: 1, role: markers, filename: assets/KR6p0092_001-X.markers.yaml, hash: 'sha256:13afb6969f3f546d9236d8ddd8ec215a1712c5e3da7a4835b581b3ccd8a72ee0'}
   - {seq: 2, role: markers, filename: assets/KR6p0092_002-X.markers.yaml, hash: 'sha256:443b28d93ad1a8d0d0e11fc4c3d8d8f0a7bd074e56a32883cf6445f71c931362'}
   - {seq: 3, role: markers, filename: assets/KR6p0092_003-X.markers.yaml, hash: 'sha256:f992d49cf81c457f423b3ec879cd65a61b59c7b66aa3f51035df80e08c4db315'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1173-A 周安士居士傳
@@ -45,7 +45,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-2
     span:
-    - front
+    - body
     - 526
     - 526
   label: No. 1173-B 像贊
@@ -55,7 +55,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-3
     span:
-    - front
+    - body
     - 1923
     - 1923
   label: 西歸直指全集目次
@@ -65,7 +65,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-4
     span:
-    - front
+    - body
     - 2467
     - 2467
   label: No. 1173-C 圖
@@ -75,7 +75,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-5
     span:
-    - front
+    - body
     - 2467
     - 2467
   label: 西方有十種勝
@@ -85,7 +85,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-6
     span:
-    - front
+    - body
     - 2473
     - 2473
   label: 雲棲大師普勸念佛
@@ -95,7 +95,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-7
     span:
-    - front
+    - body
     - 2481
     - 2481
   label: 念佛九種勝
@@ -105,7 +105,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-8
     span:
-    - front
+    - body
     - 2486
     - 2486
   label: 三界四生六道
@@ -115,7 +115,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-9
     span:
-    - front
+    - body
     - 2492
     - 2492
   label: 七種不淨觀
@@ -125,7 +125,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-10
     span:
-    - front
+    - body
     - 2497
     - 2497
   label: 三種人必定往生
@@ -135,7 +135,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-11
     span:
-    - front
+    - body
     - 2504
     - 2504
   label: 發五種心決定往生
@@ -145,7 +145,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-12
     span:
-    - front
+    - body
     - 2512
     - 2512
   label: 九想觀
@@ -155,7 +155,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-13
     span:
-    - front
+    - body
     - 2515
     - 2515
   label: 白骨觀
@@ -165,7 +165,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0092_X_000-mulu-14
     span:
-    - front
+    - body
     - 2518
     - 2518
   label: 七可惜
@@ -2081,4 +2081,4 @@ table_of_contents:
   label: No. 1173-D
   type: mulu
   level: 1
-hash: sha256:0350f7a3a16dc466b11f8c11fd458a649c65df9f50b63fd639ab406b1d059138
+hash: sha256:706b8bc272acab7aaf7c886083e76a439ae044956cccaca78ea782427e572c8a
